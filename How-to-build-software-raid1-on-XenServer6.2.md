@@ -1,18 +1,18 @@
-1.Upload file BuildRaid1.sh lên server
-2.Gõ lệnh:  vgdisplay
- (Nếu không ra gì hết =>lúc cài Xen đã bị lỗi => format hết ổ cứng và cài lại. 
+1. Upload file BuildRaid1.sh lên server
+2. Gõ lệnh:  
+`vgdisplay`   
+(Nếu không ra gì hết =>lúc cài Xen đã bị lỗi => format hết ổ cứng và cài lại.   
 Đề nghị : dùng Gpart ở cd hirenboot 15 để format sạch sẽ.)
-3.Copy VG Name
-4.Gõ lệnh :
-•chmod +x BuildRaid1.sh
-•./BuildRaid1.sh
-5.Khi hiện ra dòng chữ "Nhap vao VG name :" : paste VG name đã copy từ trước vào, enter.
-6.Sau khi server khởi động lại, gõ lệnh :
-•mdadm -a /dev/md0 /dev/sda1
-•mdadm -a /dev/md1 /dev/sda2
-•mdadm -a /dev/md2 /dev/sda3
-•watch -n 1 cat /proc/mdstat (lệnh này để theo dõi tiến trình sync dữ liệu giữa 2 ổ cứng)
-7.Xong :)
+3. Copy VG Name
+4. Gõ lệnh :  
+`chmod +x BuildRaid1.sh`  
+`./BuildRaid1.sh`   
+5. Khi hiện ra dòng chữ "Nhap vao VG name :" : paste VG name đã copy từ trước vào, enter.
+6. Sau khi server khởi động lại, gõ lệnh :   
+`mdadm -a /dev/md0 /dev/sda1`   
+`mdadm -a /dev/md1 /dev/sda2`   
+`mdadm -a /dev/md2 /dev/sda3`   
+`watch -n 1 cat /proc/mdstat` (lệnh này để theo dõi tiến trình sync dữ liệu giữa 2 ổ cứng)
 
 Lỗi & cách khắc phục :
 
