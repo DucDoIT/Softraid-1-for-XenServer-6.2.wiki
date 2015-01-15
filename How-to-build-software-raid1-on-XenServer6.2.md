@@ -21,8 +21,8 @@ Lỗi & cách khắc phục :
 (Nên dùng Gpart trên hiren boot 15.2 để format sạch sẽ)
 
 2. Nếu khi gõ lệnh mdadm -a /dev/md0 /dev/sda1 thấy lỗi : mdadm device or resource busy
-- Thực hiện theo các bước sau :
-•Tắt server
-•Vô BIOS chuyển boot mặc định về ổ thứ 2
-•Mở server
+- Thực hiện theo các bước sau :   
+•Tắt server   
+•Vô BIOS chuyển boot mặc định về ổ thứ 2   
+•Mở server   
 •Thử lại lệnh : mdadm -a /dev/md0 /dev/sda1
